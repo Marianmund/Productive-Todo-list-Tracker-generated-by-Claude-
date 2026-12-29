@@ -28,3 +28,15 @@ dialog::backdrop{background:#0006}
 .actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
 #toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%)}
 #toast button{background:var(--ink);color:var(--bg)}
+.effort,.cue{background:var(--surface);border-radius:18px;padding:16px 18px;margin:20px 0}
+output{display:block;font-size:28px;font-weight:600}
+#effort{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;border:0;padding:0}
+#effort::-webkit-slider-runnable-track{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--accent) calc(var(--p)*100%),var(--line) 0)}
+#effort::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-10px;border-radius:50%;background:#fff;box-shadow:0 1px 6px #0006;transition:transform .15s}
+#effort:active::-webkit-slider-thumb{transform:scale(1.18)}
+#effort::-moz-range-track{height:12px;border-radius:6px;background:var(--line)}
+#effort::-moz-range-progress{height:12px;border-radius:6px;background:var(--accent)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.done .check{animation:pop .25s}@keyframes pop{50%{transform:scale(1.25)}}
+.actions{flex-wrap:wrap}dialog{max-height:90vh}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

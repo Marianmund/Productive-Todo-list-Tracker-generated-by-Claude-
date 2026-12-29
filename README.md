@@ -14,3 +14,6 @@ Roadmap: habits; insights and reviews; goals, milestones, subtasks, recurrence, 
 
 ## Effort and starting
 The daily effort slider changes recommendations only; tasks and deadlines stay untouched. "Start 5 min" continues automatically up to the suggested session length.
+
+## Planner
+`planner.js` adds daily and weekly planning, the sidebar and settings. New data keys: pref, plans, obj, slim.
